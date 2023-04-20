@@ -1,8 +1,8 @@
-Debriefing 
+# Debriefing 
 
  
 
-Contactgegevens 
+## Contactgegevens 
 
  
 
@@ -18,39 +18,39 @@ Email: Contact@luckykat.nl
 
  
 
-Achtergrondinformatie  
+## Achtergrondinformatie  
 
 Luckykat richt zich met name op het vervaardigen en produceren van foto- en videomateriaal voor sociale mediaplatforms, met als belangrijkste doelgroep het MKB. 
 
  
 
-Opdrachtomschrijving 
+## Opdrachtomschrijving 
 
  
 
 De bedoeling van de website is om de gebruiker via een customer journey te laten kennismaken met het bedrijf en haar activiteiten, met als uiteindelijk doel om de gebruiker in contact te brengen met Luckykat. 
 
-Aanleiding 
+## Aanleiding 
 
  
 
 De bestaande website dient te worden verbeterd, aangezien deze momenteel te traag werkt en een verouderde uitstraling heeft. Het is wenselijk dat de website overzichtelijker wordt en voldoet aan de laatste trends. 
  
 
-Doelstelling 
+## Doelstelling 
 
  
 
 Er dient een basis te worden gelegd voor een nieuwe website, waarbij er heldere documentatie beschikbaar moet zijn zodat deze indien nodig overgedragen kan worden aan een andere ontwikkelaar of ontwerper. 
  
 
-Oplevering 
+## Oplevering 
 
  
 
 16-6 
 
-Randvoorwaarden 
+## Randvoorwaarden 
 
  
 
@@ -66,13 +66,13 @@ Paralax effect
 
 Product detailpagina  
 
-Gebruikers 
+## Gebruikers 
 
  
 
 Gebruikers van deze website zullen eindverantwoordelijken zijn van mkb. Ondernemers of marketeers.  
 
-Relatie met andere projecten 
+## Relatie met andere projecten 
 
  
 
