@@ -1,3 +1,17 @@
 # Analyseren 
 
-In deze sprint heb ik een afspraak gemaakt met mijn opdrachtgever om een briefing te krijgen. Ik wi
+In deze sprint heb ik een afspraak gemaakt met mijn opdrachtgever om een briefing te krijgen. Van tevoren had ik minimale informatie over het bedrijf en de opdracht dus heb ik een een standaard debriefing document opgesteld en aan hand daarvan vragen gesteld over de opdracht. De debriefing is hier te vinden: 
+
+## Keuzes framework
+
+- Sveltekit 
+- Astro.js 
+
+Sveltekit is een SSR framework en Astro.js ook. SSR websites runnen sneller als de html renderd word op de server. Astro heeft daarnaast wel een wat hogere learing curve dan sveltekit. Beide leveren hoe dan ook een hoge performance.
+
+## Keuze CMS 
+
+- Prismic 
+
+Primsic is een gebruiksvriendelijke cms die makkelijk te gebruiken is voor zowel de gebruiker als developer. Er is geen technische ervaring nodig om prismic te leren en tevens heeft het ook een fijne developer experience op veel gebieden. 
+
