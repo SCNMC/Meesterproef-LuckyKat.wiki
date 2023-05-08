@@ -2,6 +2,8 @@
 
 In deze sprint heb ik een afspraak gemaakt met mijn opdrachtgever om een briefing te krijgen. Van tevoren had ik minimale informatie over het bedrijf en de opdracht dus heb ik een een standaard debriefing document opgesteld en aan hand daarvan vragen gesteld over de opdracht. De debriefing is hier te vinden: 
 
+
+
 ## Keuzes framework
 
 - Sveltekit 
