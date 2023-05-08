@@ -2,7 +2,7 @@
 
 # Ontwerpen 
 
-Ik ben begonnen met een layout te schetsen op papier voordat ik dit ga overzetten naar een figma file. Daarna ben ik begonnen met een aantal figma schetsen te maken. Deze heb ik laten zien om hierop feedback te krijgen. 
+Ik ben begonnen met een layout te schetsen op papier voordat ik dit ga overzetten naar een figma file. Daarna ben ik begonnen met een aantal figma schetsen te maken. Deze heb ik laten zien om hierop feedback te krijgen. In totaal heb ik 3 feedback momenten gehad op mijn ontwerpen.
 
 ## Papieren layout schetsen 
 
