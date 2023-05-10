@@ -4,6 +4,7 @@
 - De gebruiker moet via een customer journey informatie verkrijgen over Luckykat 
 - De gebruiker moet overgehaald worden om contact op te nemen met Luckykat
 - De gebruiker moet geamuseerd worden tijdens het navigeren van de website 
+- De gebruiker moet een "wow" effect krijgen aan het begin van de pagina
 
 ## Bedrijfseisen 
 
@@ -16,7 +17,7 @@
 
 - De website moet semantisch zijn
 - De website moet op alle moderne devices werken 
-- De website heeft een hoge performance nodig 
+- Het cms moet gebruiksvriendelijk zijn
 
 
 
