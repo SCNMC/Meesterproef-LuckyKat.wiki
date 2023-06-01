@@ -17,6 +17,12 @@ https://www.figma.com/file/YxOtkDMTMzEAgF7ERdyDx1/Luckykat-feedback-3?type=desig
 
 Kan beginnen met bouwen. 
 
+# Analyseren 
+
+## Data model 
+
+<img width="500" alt="Schermafbeelding 2023-06-01 om 13 35 42" src="https://github.com/SCNMC/Meesterproef-LuckyKat/assets/90189750/1eb46a8c-3be1-4069-ae6f-144950eefa26">
+
 
 
 
