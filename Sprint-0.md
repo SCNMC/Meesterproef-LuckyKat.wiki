@@ -7,6 +7,7 @@ In deze sprint heb ik een afspraak gemaakt met mijn opdrachtgever om een briefin
 - Mobile first bouwen 
 - Witte achtergrond met veel kleuren (huisstijl)
 - Een pakkende begin animatie 
+- Paralax animatie voor beelden
 - Homepage met unique selling points
 - Contact pagina 
 - About us pagina 
@@ -25,5 +26,11 @@ Sveltekit is een SSR framework en Astro.js ook. SSR websites runnen sneller als 
 
 - Prismic 
 
-Primsic is een gebruiksvriendelijke cms die makkelijk te gebruiken is voor zowel de gebruiker als developer. Er is geen technische ervaring nodig om prismic te leren en tevens heeft het ook een fijne developer experience op veel gebieden. 
+Primsic is een gebruiksvriendelijke cms die makkelijk te gebruiken is voor zowel de gebruiker als developer. Er is geen technische ervaring nodig om prismic te leren en tevens heeft het ook een fijne developer experience op veel gebieden. Dit maakt prismic dus een geschikte cms voor een opdrachtgever die bijvoorbeeld geen technische ervaring heeft.
+
+## Keuze animation library 
+
+- Greensock 
+
+Mijn keuze voor het maken van de animaties gaat naar de library GSAP oftewel Greensock. Ik heb deze library gekozen omdat het een fijne dx heeft en er een grote community is. Er is veel informatie te vinden over het maken van animaties. Verder heeft Greensock een goede documentatie die je goed ondersteund in het vinden van info. 
 
