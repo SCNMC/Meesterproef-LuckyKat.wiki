@@ -15,7 +15,7 @@
 
 ## Technische eisen 
 
-- De website moet semantisch zijn
+- De website moet sneller zijn dan de huidige website
 - De website moet op alle moderne devices werken 
 - Het cms moet gebruiksvriendelijk zijn
 
