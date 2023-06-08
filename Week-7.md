@@ -10,7 +10,7 @@ In deze week heb ik mij voornamelijk gefocust op het opschonen van mijn code. Aa
 
 # Testen 
 
-## Accesibbility check
+## Accessibility check
 
 ### Lighthouse score before 
 <img width="535" alt="Schermafbeelding 2023-06-08 om 22 20 21" src="https://github.com/SCNMC/Meesterproef-LuckyKat/assets/90189750/82e59112-e7ac-475b-bbfd-4f76dfc15dba">
