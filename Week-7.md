@@ -22,7 +22,7 @@ In deze week heb ik mij voornamelijk gefocust op het opschonen van mijn code. Aa
 - Contrast verbeteren van sommige teksten 
 
 ### Lighthouse score after 
-<img width="714" alt="Schermafbeelding 2023-06-08 om 22 22 22" src="https://github.com/SCNMC/Meesterproef-LuckyKat/assets/90189750/a8f17ef0-05db-4b9a-a4ee-dcd0b33dd76e">
+<img width="535" alt="Schermafbeelding 2023-06-08 om 22 22 22" src="https://github.com/SCNMC/Meesterproef-LuckyKat/assets/90189750/a8f17ef0-05db-4b9a-a4ee-dcd0b33dd76e">
 
 
 
