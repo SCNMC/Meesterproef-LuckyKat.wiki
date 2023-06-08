@@ -8,17 +8,6 @@ Ik heb deze week de workpagina afgemaakt.
 
 Vervolgens ben ik bezig geweest met het bouwen van de contact pagina. Dit was relatief simpel te bouwen omdat het design niet heel ingewikkeld was. 
 
-# Ontwerpen en Bouwen 
-
-## About us pagina 
-
-Dit was de laatste pagina die gebouwd moest worden. Omdat ik vergeten was om een ontwerp te maken voor deze pagina ben ik een stap terug in de DLC gegaan. Ik heb een simpele about us pagina designed en heb deze vervolgens gebouwd. 
-
-Het ontwerp is hier te vinden: https://www.figma.com/file/YxOtkDMTMzEAgF7ERdyDx1/Luckykat-feedback-3?type=design&node-id=0-1&t=Lu3hM5d1rnuhqDJw-0
-
-
-
-
 ## Animaties
 
 Eenmaal klaar met de gehele website ben ik animaties gaan maken zoals afgesproken met de H. Ik heb ervoor gekozen om de animaties als laatste te maken omdat deze soms meer tijd kunnen innemen en het voornamelijk belangrijker was om de website te hebben staan. Animaties kunnen altijd later nog toegevoegd worden. 
@@ -33,12 +22,22 @@ Animaties die ik heb gemaakt voor deze website
 - Paralax effect op de images 
 - Scroltrigger effect (later vervangen door moving collaborations)
 - Moving collaborations 
+# Ontwerpen en Bouwen 
+
+## About us pagina 
+
+Dit was de laatste pagina die gebouwd moest worden. Omdat ik vergeten was om een ontwerp te maken voor deze pagina ben ik een stap terug in de DLC gegaan. Ik heb een simpele about us pagina designed en heb deze vervolgens gebouwd. 
+
+Het ontwerp is hier te vinden: https://www.figma.com/file/YxOtkDMTMzEAgF7ERdyDx1/Luckykat-feedback-3?type=design&node-id=0-1&t=Lu3hM5d1rnuhqDJw-0
+
+
+
 
 # Testen 
 
 ## Scrolltrigger
 
-Op de section voor de collaboration had ik eerst een srolltrigger effect gemaakt die ervoor zorgde dat de collaboration links en rechts van elkaar afschoven. Ik heb bij het testen hiervan ondervonden dat de scrolltrigger ervoor zorgde dat andere paginas laggy werden. Ook zorgde de scrolltrigger ervoor dat de performance op mobiel slechter werd. Een aantal bugs heb ik kunnen fixen, maar ik was niet tevreden over het resultaat op de telefoon.
+Op de section voor de collaboration had ik eerst een scrolltrigger effect gemaakt die ervoor zorgde dat de collaboration links en rechts van elkaar afschoven. Ik heb bij het testen hiervan ondervonden dat de scrolltrigger ervoor zorgde dat andere paginas laggy werden. Ook zorgde de scrolltrigger ervoor dat de performance op mobiel slechter werd. Een aantal bugs heb ik kunnen fixen, maar ik was niet tevreden over het resultaat op de telefoon.
 Ik heb daarom ervoor gekozen om scrolltrigger te verwijderen en hiervoor een wat simpelere animatie neer te zetten. Beide animaties waren goedgekeurd door de opdrachtgever dus dit was geen probleem verder. 
 
 
