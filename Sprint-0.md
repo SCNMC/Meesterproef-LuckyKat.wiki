@@ -26,7 +26,7 @@ Sveltekit is een SSR framework en Astro.js ook. SSR websites runnen sneller als 
 
 - Prismic 
 
-Primsic is een gebruiksvriendelijke cms die makkelijk te gebruiken is voor zowel de gebruiker als developer. Er is geen technische ervaring nodig om prismic te leren en tevens heeft het ook een fijne developer experience op veel gebieden. Dit maakt prismic dus een geschikte cms voor een opdrachtgever die bijvoorbeeld geen technische ervaring heeft.
+Primsic is een gebruiksvriendelijke cms die makkelijk te gebruiken is voor zowel de gebruiker als developer. Er is geen technische ervaring nodig om prismic te leren en tevens heeft het ook een fijne developer experience op veel gebieden. Dit maakt prismic dus een geschikte cms voor een opdrachtgever die bijvoorbeeld geen technische ervaring heeft. 
 
 ## Keuze animation library 
 
