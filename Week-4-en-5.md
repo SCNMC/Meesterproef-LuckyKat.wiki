@@ -118,3 +118,14 @@ In de css geef ik de background mijn aangemaakte variable die ik in de html heb 
 />
 ```
 In mijn page.svelte kan dit de p en de button nu verschillende kleuren geven. 
+
+# Integreren en Testen 
+
+Ik heb aan het begin al gelijk een vercel link aangemaakt. Hierdoor kon ik ook testen hoe dit voor gebruikers eruit kwam te zien. Deze week kwam ik tijdens het testen een aantal issues tegen:
+
+Test issues: 
+
+- Youtube embed werkt niet
+- Iframe geeft inline styling mee 
+
+Mijn oplossingen was om videos vanuit Vimeo te embedden, dit werkt namelijk wel. De iframe issue heb im opgelost door dit op te zoeken op het internet. Daar kwam ik een oplossing tegen die ervoor gezorgd heeft dat ik mijn iframe responsive kreeg. 
