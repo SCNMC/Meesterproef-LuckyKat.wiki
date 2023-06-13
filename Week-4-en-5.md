@@ -30,3 +30,52 @@ Voor de homepage ben ik een 2 weken ongeveer bezig geweest. Wat het langst heeft
 Verder was het lastig om een video te embedden uit youtube met prismic. De youtube embed link is volgens prismic geen geldige Oembed link. Ik heb zelf meerdere links geprobeerd en veel opgezocht maar dit is niet gelukt. Uiteindelijk ben ik naar Vimeo gegaan waar de links prima werken. Wel zit hier een limiet op van 2 video voor de gratis versie.  
 
 Omdat ik al een header en footer had gemaakt was de work pagina makkelijk om te maken. Het enige wat ik moest maken was een simpele hero. Daarnaast heb ik een grid gemaakt waar alle videos van werk dat is gemaakt door Luckykat te zien is.
+
+## Kenmerken 
+
+Een belangrijke gedeelde van de homepage waren de unique selling points afgekort USP's. De USP's zijn er om de gebruiker begrip te laten krijgen over het bedrijf, tevens laat de usp zien wat het bedrijf te bieden heeft. Mijn ontwerp van de USP heeft verschillende kleuren. Ik moest daarom een manier bedenken om het component voor de usp die videos bevat 1 keer te schrijven. 
+
+Voorbeel Usp component:
+
+```js
+<script>
+	import * as prismicH from "@prismicio/helpers";
+	export let uspTitle;
+	export let uspImage;
+	export let uspDescription;
+	export let uspButton;
+	export let textColor = `red`;
+	export let width = `${4}rem`;
+	export let buttonColor = `red`;
+	export let uspVideo;
+</script>
+```
+
+```html
+<section>
+	<h2>{@html prismicH.asText(uspTitle)}</h2>
+	<div class="divie">
+		<div>
+			<iframe
+				src={uspVideo}
+				title="Iframe-video"
+				frameborder="0"
+				allow="autoplay; fullscreen; picture-in-picture"
+				allowfullscreen
+				style="position:absolute;top:0;left:0;width:100%;height:100%;"
+				autopause="0"
+			/></div
+		>
+	</div>
+	<div class="info">
+		<p style="--color:{textColor};--width:{width}"
+			>{@html prismicH.asHTML(uspDescription)}</p
+		>
+		<button style="--color:{buttonColor};--width:{width}"
+			><a href="">{@html prismicH.asHTML(uspButton)}</a>
+			<img src="/assets/arrowup.png" alt="arrowicon" /></button
+		>
+	</div>
+</section>
+```
+
