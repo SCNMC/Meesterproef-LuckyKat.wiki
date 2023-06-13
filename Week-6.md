@@ -41,6 +41,44 @@ Het ontwerp is hier te vinden: https://www.figma.com/file/YxOtkDMTMzEAgF7ERdyDx1
 ## Scrolltrigger
 
 Op de section voor de collaboration had ik eerst een scrolltrigger effect gemaakt die ervoor zorgde dat de collaboration links en rechts van elkaar afschoven. Ik heb bij het testen hiervan ondervonden dat de scrolltrigger ervoor zorgde dat andere paginas laggy werden. Ook zorgde de scrolltrigger ervoor dat de performance op mobiel slechter werd. Een aantal bugs heb ik kunnen fixen, maar ik was niet tevreden over het resultaat op de telefoon.
-Ik heb daarom ervoor gekozen om scrolltrigger te verwijderen en hiervoor een wat simpelere animatie neer te zetten. Beide animaties waren goedgekeurd door de opdrachtgever dus dit was geen probleem verder. 
+Ik heb daarom ervoor gekozen om scrolltrigger te verwijderen en hiervoor een wat simpelere animatie neer te zetten. Beide animaties waren goedgekeurd door de opdrachtgever dus dit was geen probleem verder. Mijn animatie is nu een soort marquee animatie die alle bedrijven laat zien waarmee Lucykat gewerkt mee heeft.
+
+Voorbeeld animatie code: 
+
+```js
+<script>
+	import { onMount } from "svelte";
+	import { gsap } from "gsap/dist/gsap";
+
+	import { onDestroy } from "svelte";
+
+
+
+	onMount(() => {
+		const collabAnimation = gsap.fromTo(
+			".collabs_item",
+			{ x: 0 },
+			{
+				x: "-40%",
+				duration: 25,
+				ease: "linear",
+				repeat: -1, 
+				repeatDelay: 0, 
+			}
+		);
+		const collab2Animation = gsap.fromTo(
+			".collabs_items",
+			{ x: 0 },
+			{
+				x: "40%",
+				duration: 25,
+				ease: "linear",
+				repeat: -1, 
+				repeatDelay: 0, 
+			}
+		);
+	});
+</script>
+```
 
 
