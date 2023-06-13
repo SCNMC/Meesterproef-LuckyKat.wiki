@@ -50,7 +50,7 @@ Voorbeel Usp component:
 	export let uspVideo;
 </script>
 ```
-Ik maak hier een variable aan voor de kleur van de text en de button. Zowel de tekst als de button hebben verschillende kleuren, en ik laat dit component 2 keer zien in mijn website. 
+Ik maak hier een prop aan voor de kleur van de text en de button. Zowel de tekst als de button hebben verschillende kleuren, en ik laat dit component 2 keer zien in mijn website. 
 
 ```html
 <section>
@@ -117,4 +117,4 @@ In de css geef ik de background mijn aangemaakte variable die ik in de html heb 
 	uspButton={document[2].data.infobutton}
 />
 ```
-In mijn page.svelte kan dit component nu verschillende kleuren geven. 
+In mijn page.svelte kan dit de p en de button nu verschillende kleuren geven. 
