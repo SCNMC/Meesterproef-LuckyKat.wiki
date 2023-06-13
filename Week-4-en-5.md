@@ -50,6 +50,7 @@ Voorbeel Usp component:
 	export let uspVideo;
 </script>
 ```
+Ik maak hier een variable aan voor de kleur van de text en de button. Zowel de tekst als de button hebben verschillende kleuren, en ik laat dit component 2 keer zien in mijn website. 
 
 ```html
 <section>
@@ -78,4 +79,41 @@ Voorbeel Usp component:
 	</div>
 </section>
 ```
+```css
+p {
+		background: var(--color);
+		color: white;
+		padding: 1em 2em;
+	}
+	button {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		align-items: center;
+		padding: 4em;
+		font-size: 0.8em;
+		gap: 1em;
+		background: var(--color);
+	}
+```
+In de css geef ik de background mijn aangemaakte variable die ik in de html heb meegegeven. 
 
+```html
+<Uspsvideo
+	textColor="#6A5ACD"
+	buttonColor="#FFDB58"
+	uspTitle={document[1].data.title}
+	uspVideo={document[0].data.video.embed_url}
+	uspDescription={document[1].data.description}
+	uspButton={document[1].data.infobutton}
+/>
+<Uspsvideo
+	textColor="#008080"
+	buttonColor="#FF6F61"
+	uspTitle={document[2].data.title}
+        uspVideo={document[2].data.video.embed_url}
+	uspDescription={document[2].data.description}
+	uspButton={document[2].data.infobutton}
+/>
+```
+In mijn page.svelte kan dit component nu verschillende kleuren geven. 
