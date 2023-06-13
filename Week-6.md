@@ -2,7 +2,7 @@
 
 ## Work pagina 
 
-Ik heb deze week de workpagina afgemaakt.
+Mijn begin van de work pagina heb ik meegenomen naar deze week
 
 ## Contact pagina 
 
@@ -25,6 +25,69 @@ Animaties die ik heb gemaakt voor deze website
 - Paralax effect op de images 
 - Scroltrigger effect (later vervangen door moving collaborations)
 - Moving collaborations 
+
+**Voorbeeld paralax animatie code:**
+
+```js
+<script>
+	import * as prismicH from "@prismicio/helpers";
+	export let uspTitle;
+	export let uspImage;
+	export let uspDescription;
+	export let uspButton;
+	export let uspsecondImage;
+	export let textColor = `red`;
+	export let width = `${4}rem`;
+	export let buttonColor = `red`;
+
+	import { onMount } from "svelte";
+	import { gsap } from "gsap/dist/gsap";
+	import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
+
+
+	onMount(() => {
+		gsap.registerPlugin(ScrollTrigger);  
+
+gsap.utils.toArray(".parralax-wrapper").forEach(function(container) {
+    let image = container.querySelector(".pap");
+  
+    let tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: container,
+          scrub: true,
+          pin: false,
+        },
+      }); 
+      tl.from(image, {
+        yPercent: -25,
+        ease: "none",
+      }).to(image, {
+        yPercent: 9,
+        ease: "none",
+      }); 
+  });
+  gsap.utils.toArray(".parralax-wrapper").forEach(function(container) {
+    let image = container.querySelector(".pok");
+  
+    let tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: container,
+          scrub: true,
+          pin: false,
+        },
+      }); 
+      tl.from(image, {
+        yPercent: -25,
+        ease: "none",
+      }).to(image, {
+        yPercent: 9,
+        ease: "none",
+      }); 
+  });
+	});
+</script>
+```
+
 # Ontwerpen en Bouwen 
 
 ## About us pagina 
