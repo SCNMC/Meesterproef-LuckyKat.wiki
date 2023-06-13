@@ -128,4 +128,4 @@ Test issues:
 - Youtube embed werkt niet
 - Iframe geeft inline styling mee 
 
-Mijn oplossingen was om videos vanuit Vimeo te embedden, dit werkt namelijk wel. De iframe issue heb im opgelost door dit op te zoeken op het internet. Daar kwam ik een oplossing tegen die ervoor gezorgd heeft dat ik mijn iframe responsive kreeg. 
+Mijn oplossingen was om videos vanuit Vimeo te embedden, dit werkt namelijk wel. De iframe issue heb ik opgelost door dit op te zoeken op het internet. Daar kwam ik een oplossing tegen die ervoor gezorgd heeft dat ik mijn iframe responsive kreeg. 
