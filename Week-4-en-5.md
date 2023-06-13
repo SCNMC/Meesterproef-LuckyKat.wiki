@@ -79,6 +79,7 @@ Ik maak hier een variable aan voor de kleur van de text en de button. Zowel de t
 	</div>
 </section>
 ```
+in de html geef ik een custom css property mee aan de P en de button.
 ```css
 p {
 		background: var(--color);
