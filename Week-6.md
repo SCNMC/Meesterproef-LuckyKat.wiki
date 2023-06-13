@@ -8,6 +8,9 @@ Ik heb deze week de workpagina afgemaakt.
 
 Vervolgens ben ik bezig geweest met het bouwen van de contact pagina. Dit was relatief simpel te bouwen omdat het design niet heel ingewikkeld was. 
 
+### to do contact pagina 
+- Form 
+
 ## Animaties
 
 Eenmaal klaar met de gehele website ben ik animaties gaan maken zoals afgesproken met de H. Ik heb ervoor gekozen om de animaties als laatste te maken omdat deze soms meer tijd kunnen innemen en het voornamelijk belangrijker was om de website te hebben staan. Animaties kunnen altijd later nog toegevoegd worden. 
