@@ -26,7 +26,7 @@ Animaties die ik heb gemaakt voor deze website
 - Scroltrigger effect (later vervangen door moving collaborations)
 - Moving collaborations 
 
-** ### Voorbeeld paralax animatie code:**
+ ### Voorbeeld paralax animatie code:
 
 ```js
 <script>
