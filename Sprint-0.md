@@ -20,9 +20,9 @@ In deze sprint heb ik een afspraak gemaakt met mijn opdrachtgever om een briefin
 - Sveltekit 
 - Astro.js 
 
-Sveltekit is een SSR framework en Astro.js ook. SSR websites runnen sneller als de html renderd word op de server. Astro heeft daarnaast wel een wat hogere learing curve dan sveltekit. Beide leveren hoe dan ook een hoge performance. Mijn keuze is uiteindelijk naar sveltekit gegaan omdat dit een fijne DX heeft. Ik heb Astro uitgetest en ben erachter gekomen dat dit meer tijd kost om te leren. Verder heb ik sveltekit al eerde gebruikt in combinatie met prismic en dit heeft een fijne werking. Daarnaast is Astro ook in beta waardoor het mij niet slim leek om hierop nu een website te gaan bouwen.
+Sveltekit is een SSR framework en Astro.js ook. SSR websites runnen sneller als de html renderd word op de server. Astro heeft daarnaast wel een wat hogere learing curve dan sveltekit. Beide leveren hoe dan ook een hoge performance. Mijn keuze is uiteindelijk naar sveltekit gegaan omdat dit een fijne DX heeft. Ik heb Astro uitgetest en ben erachter gekomen dat dit meer tijd kost om te leren, er is ernaast weinig documentatie te vinden over het gebruik met prismic. Verder heb ik sveltekit al eerder gebruikt in combinatie met prismic en dit heeft een fijne werking.
 
-Gevolg van deze keuze is dat mijn website minder snel zal werken dan als ik dit met astro zal bouwen. Maar afhankelijk van het type website dat ik bouw is sveltekit een prima keuze en zal mijn website mits goed gebouwd ook een goede performance hebben.
+Gevolg van deze keuze is dat mijn website minder snel zal werken dan als ik dit met astro zal bouwen, astro is namelijk een content-focused we. Maar afhankelijk van het type website dat ik bouw is sveltekit een prima keuze en zal mijn website mits goed gebouwd ook een goede performance hebben.
 ## Keuze CMS 
 
 - Prismic 
