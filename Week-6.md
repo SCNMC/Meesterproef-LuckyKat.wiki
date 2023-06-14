@@ -44,46 +44,45 @@ Animaties die ik heb gemaakt voor deze website
 	import { gsap } from "gsap/dist/gsap";
 	import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 
-
 	onMount(() => {
-		gsap.registerPlugin(ScrollTrigger);  
+		gsap.registerPlugin(ScrollTrigger);
 
-gsap.utils.toArray(".parralax-wrapper").forEach(function(container) {
-    let image = container.querySelector(".pap");
-  
-    let tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: container,
-          scrub: true,
-          pin: false,
-        },
-      }); 
-      tl.from(image, {
-        yPercent: -25,
-        ease: "none",
-      }).to(image, {
-        yPercent: 9,
-        ease: "none",
-      }); 
-  });
-  gsap.utils.toArray(".parralax-wrapper").forEach(function(container) {
-    let image = container.querySelector(".pok");
-  
-    let tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: container,
-          scrub: true,
-          pin: false,
-        },
-      }); 
-      tl.from(image, {
-        yPercent: -25,
-        ease: "none",
-      }).to(image, {
-        yPercent: 9,
-        ease: "none",
-      }); 
-  });
+		gsap.utils.toArray(".parralax-wrapper").forEach(function (container) {
+			let image = container.querySelector(".rightImage");
+
+			let tl = gsap.timeline({
+				scrollTrigger: {
+					trigger: container,
+					scrub: true,
+					pin: false,
+				},
+			});
+			tl.from(image, {
+				yPercent: -25,
+				ease: "none",
+			}).to(image, {
+				yPercent: 9,
+				ease: "none",
+			});
+		});
+		gsap.utils.toArray(".parralax-wrapper").forEach(function (container) {
+			let image = container.querySelector(".leftImage");
+
+			let tl = gsap.timeline({
+				scrollTrigger: {
+					trigger: container,
+					scrub: true,
+					pin: false,
+				},
+			});
+			tl.from(image, {
+				yPercent: -25,
+				ease: "none",
+			}).to(image, {
+				yPercent: 9,
+				ease: "none",
+			});
+		});
 	});
 </script>
 ```
